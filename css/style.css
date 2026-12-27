@@ -4592,14 +4592,9 @@ html {
     border: none;
     background: #2563EB;
     color: white;
-    font-size: 22
+    font-size: 22px;
+    cursor: pointer;
+}
 
-
-
-
-
-
-
-
-   
-    
+/* Korije depasman footer sou telefòn */
+.main-footer { box-sizing: border-box; width: auto; max-width: 100%; }
